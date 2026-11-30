@@ -88,6 +88,11 @@ body {
   color: white;
   border-color: #6366f1;
 }
+.filter-btn.cheap{
+    background: #6366f1;
+  color: white;
+  border-color: #6366f1;
+}
 
 main {
   max-width: 960px;
