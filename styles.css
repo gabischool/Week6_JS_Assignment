@@ -1,3 +1,4 @@
+ 
 /* Week 6 — Product Catalog */
 
 * { box-sizing: border-box; }
@@ -100,7 +101,7 @@ main {
   gap: 16px;
 }
 
-/* Product card — your .map() will produce these */
+/* Product card */
 .card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
