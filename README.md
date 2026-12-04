@@ -1,6 +1,6 @@
 # Week 6 — Callbacks, `.map`, `.filter` & the DOM 🛍️
 
-You're going to build a tiny **store** — a page that lists products, lets the user filter by what's on sale, and lets them **add items to a cart**. It's small on purpose: the goal is to *understand* the ideas, not to write a lot of code.
+You're going to build a tiny **store** — a page that lists products, lets the user filter by what's on sale, and lets them **add items to a cart**. It's small on purpose: the goal is to _understand_ the ideas, not to write a lot of code.
 
 - **The DOM** — find an element, then change the page
 - **Callbacks** — handing a function to another function
@@ -44,19 +44,19 @@ The HTML, CSS, and product data are already written. **Your job is the JavaScrip
 
 Work through them in order. **Tasks 1 and 4 are already written for you** — read them so you understand what's there. You write **Tasks 2, 3, and 5**. All the instructions live in the comments inside `challenges.js`.
 
-### Task 1 — Select your elements 🔎  *(the DOM)* — ✅ done for you
+### Task 1 — Select your elements 🔎 _(the DOM)_ — ✅ done for you
 
 At the top of `challenges.js`, the elements you'll reuse are already grabbed with `document.querySelector` (the product list, the filter bar, the two buttons, and the two cart elements). Read them so you know what variables exist before you start.
 
 ---
 
-### Task 2 — Build the cards with `.map()` 🗺️  *(your turn ✍️)*
+### Task 2 — Build the cards with `.map()` 🗺️ _(your turn ✍️)_
 
 Write the `productsToHTML(list)` function. It should take the list of products and return **one** string of HTML — a card for each product. Use `.map()` to turn each product into a card, then join the results into a single string. The exact card markup to produce is shown in the comment above the function, including the **Add to Cart** button that stores the product's name in `data-name`.
 
 ---
 
-### Task 3 — Filter the products on click 🖱️  *(addEventListener + `.filter()`, your turn ✍️)*
+### Task 3 — Filter the products on click 🖱️ _(addEventListener + `.filter()`, your turn ✍️)_
 
 There's already **one** click listener on the whole filter bar. Step 1 (deciding which products to keep, using `.filter()`) is done for you. You finish two things:
 
@@ -69,13 +69,13 @@ The function handed to `.filter()` is a **callback** — it runs on every produc
 
 ---
 
-### Task 4 — Show the cart 🧾  *(`.map()` again)* — ✅ done for you
+### Task 4 — Show the cart 🧾 _(`.map()` again)_ — ✅ done for you
 
-The `renderCart()` function is already written. Read it so you understand it: it sets the cart count from how many items are in the cart, and uses `.map()` to turn the list of names into the cart list. You'll *call* this function from Task 5.
+The `renderCart()` function is already written. Read it so you understand it: it sets the cart count from how many items are in the cart, and uses `.map()` to turn the list of names into the cart list. You'll _call_ this function from Task 5.
 
 ---
 
-### Task 5 — Add to Cart with **one** `addEventListener` 🛒  *(your turn ✍️)*
+### Task 5 — Add to Cart with **one** `addEventListener` 🛒 _(your turn ✍️)_
 
 The Add buttons get redrawn every time you filter, so instead of wiring up each button there's **one** listener on the whole product list. Fill in the three steps inside it:
 
@@ -83,7 +83,7 @@ The Add buttons get redrawn every time you filter, so instead of wiring up each 
 - **Step 2:** if it was, read the product name off the button and add it to the `cart` array.
 - **Step 3:** call `renderCart()` so the cart display updates.
 
-> 💡 `event.target` is the exact thing the user clicked. Its `classList` tells you *if* it was an Add button, and its `dataset` reads the `data-name` you set back in Task 2.
+> 💡 `event.target` is the exact thing the user clicked. Its `classList` tells you _if_ it was an Add button, and its `dataset` reads the `data-name` you set back in Task 2.
 
 The bottom of `challenges.js` already draws everything on page load, so once your three tasks work, the page comes alive on refresh.
 
