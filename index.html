@@ -1,34 +1,59 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gabi Store — Week 6 </title>
-  <link rel="stylesheet" href="style.css" />
+
+  <title>Gabi Store — Week 6</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
 
+  <!-- Store Header -->
   <header class="page-header">
     <h1>🛍️ Gabi Store</h1>
     <p>A tiny product catalog</p>
   </header>
 
-  <!-- Cart panel — your JS fills in the count and the list -->
+
+  <!-- Shopping Cart -->
   <section class="cart" aria-label="Shopping cart">
+
     <h2>🛒 Cart (<span id="cart-count">0</span>)</h2>
+
     <ul id="cart-items" class="cart-items"></ul>
+
   </section>
 
+
+  <!-- Product Filter Buttons -->
   <nav id="filters" class="filters">
-    <button id="btn-all" class="filter-btn active">All Products</button>
-    <button id="btn-sale" class="filter-btn">On Sale</button>
+
+    <button id="btn-all" class="filter-btn active">
+      All Products
+    </button>
+
+    <button id="btn-sale" class="filter-btn">
+      On Sale
+    </button>
+
   </nav>
 
+
+  <!-- Product Cards -->
   <main>
-    <!-- Product cards get inserted here by challenges.js -->
+
     <div id="product-list" class="product-list"></div>
+
   </main>
 
+
+  <!-- JavaScript File -->
   <script src="challenges.js"></script>
+
 </body>
 </html>
